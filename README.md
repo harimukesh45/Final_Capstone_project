@@ -4,7 +4,7 @@
 
 This Python console application helps Security Operations Centre (SOC) analysts and managers decide which vulnerabilities to address first. It scores each finding by multiplying vulnerability severity by asset criticality. Teams can then assign incidents to analysts, track response actions and verify that remediation tasks are complete before closing an incident.
 
-The application stores operational records in SQL Server and maintains an activity log in MongoDB. ChatGPT assisted with project design, implementation, testing and documentation.
+The application stores operational records in SQL Server and maintains an activity log in MongoDB.
 
 ## Actors
 
