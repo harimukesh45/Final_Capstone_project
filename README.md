@@ -6,6 +6,28 @@ This Python console application helps Security Operations Centre (SOC) analysts 
 
 The application stores operational records in SQL Server and maintains an activity log in MongoDB. ChatGPT assisted with project design, implementation, testing and documentation.
 
+## Actors
+
+| Actor | Responsibilities |
+| --- | --- |
+| SOC Analyst | Records findings, investigates assigned incidents, documents actions and tracks fixes. |
+| SOC Manager | Reviews asset risk, assigns incidents, balances analyst workloads and monitors escalations. |
+
+Both actors use the same console. The application records the operator’s name for auditing and does not enforce role-based permissions.
+
+## Features
+
+| Feature | What users can do |
+| --- | --- |
+| Asset management | Add, view and update assets, set their criticality and delete assets that have no findings. |
+| Vulnerability tracking | Link a vulnerability to an asset and check its status. The system prevents duplicate links. |
+| Risk scoring | Prioritise findings by severity × asset criticality and see how changes in criticality affect the ranking. |
+| Incident management | Assign or reassign incidents, record actions and follow each incident from creation to closure. |
+| Workload and escalation | Check analyst workloads and identify overdue critical incidents. Each analyst can have up to five open incidents. |
+| Remediation | Create and complete tasks for a finding. All related tasks must be complete before an incident can close. |
+| Reports | View open findings by severity, the ten assets with the highest total open risk and open incidents per analyst. |
+| Activity log | Review who performed an operation, when it occurred and which record it affected. |
+
 ## Sprint 1 — Database and Domain Model (Days 1–3)
 
 | Task | Work completed |
