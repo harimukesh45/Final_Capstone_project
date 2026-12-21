@@ -1,0 +1,4 @@
+pyodbc>=5.2,<6
+pymongo>=4.10,<5
+tabulate>=0.9,<1
+mongomock>=4.3,<5

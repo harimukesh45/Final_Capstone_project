@@ -1,0 +1,40 @@
+test_analyst (tests.test_entities.EntityTests.test_analyst) ... ok
+test_asset (tests.test_entities.EntityTests.test_asset) ... ok
+test_finding (tests.test_entities.EntityTests.test_finding) ... ok
+test_incident (tests.test_entities.EntityTests.test_incident) ... ok
+test_incident_action (tests.test_entities.EntityTests.test_incident_action) ... ok
+test_remediation_task (tests.test_entities.EntityTests.test_remediation_task) ... ok
+test_vulnerability (tests.test_entities.EntityTests.test_vulnerability) ... ok
+test_asset_crud (tests.test_functionality.FunctionalityTests.test_asset_crud) ... ok
+test_br1_reject_duplicate (tests.test_functionality.FunctionalityTests.test_br1_reject_duplicate) ... ok
+test_br1_reuse_across_assets (tests.test_functionality.FunctionalityTests.test_br1_reuse_across_assets) ... ok
+test_br2_allow_close (tests.test_functionality.FunctionalityTests.test_br2_allow_close) ... ok
+test_br2_block_close (tests.test_functionality.FunctionalityTests.test_br2_block_close) ... ok
+test_br3_fifth_allowed (tests.test_functionality.FunctionalityTests.test_br3_fifth_allowed) ... ok
+test_br3_sixth_denied (tests.test_functionality.FunctionalityTests.test_br3_sixth_denied) ... ok
+test_br4_acknowledged_in_time (tests.test_functionality.FunctionalityTests.test_br4_acknowledged_in_time) ... ok
+test_br4_deadline_during_input (tests.test_functionality.FunctionalityTests.test_br4_deadline_during_input) ... ok
+test_br4_refresh_boundary (tests.test_functionality.FunctionalityTests.test_br4_refresh_boundary) ... ok
+test_console_full_workflow (tests.test_functionality.FunctionalityTests.test_console_full_workflow) ... ok
+test_console_navigation (tests.test_functionality.FunctionalityTests.test_console_navigation) ... ok
+test_delivery_retry_does_not_duplicate (tests.test_functionality.FunctionalityTests.test_delivery_retry_does_not_duplicate) ... ok
+test_invalid_inputs (tests.test_functionality.FunctionalityTests.test_invalid_inputs) ... ok
+test_last_task_fixes_finding (tests.test_functionality.FunctionalityTests.test_last_task_fixes_finding) ... ok
+test_lifecycle_and_action_only (tests.test_functionality.FunctionalityTests.test_lifecycle_and_action_only) ... ok
+test_missing_id (tests.test_functionality.FunctionalityTests.test_missing_id) ... ok
+test_mongo_filter_and_counts (tests.test_functionality.FunctionalityTests.test_mongo_filter_and_counts) ... ok
+test_new_vulnerability (tests.test_functionality.FunctionalityTests.test_new_vulnerability) ... ok
+test_protected_asset (tests.test_functionality.FunctionalityTests.test_protected_asset) ... ok
+test_r1_severity (tests.test_functionality.FunctionalityTests.test_r1_severity) ... ok
+test_r2_limit (tests.test_functionality.FunctionalityTests.test_r2_limit) ... ok
+test_r2_totals (tests.test_functionality.FunctionalityTests.test_r2_totals) ... ok
+test_r3_idle_analysts (tests.test_functionality.FunctionalityTests.test_r3_idle_analysts) ... ok
+test_reassignment_checks_limit (tests.test_functionality.FunctionalityTests.test_reassignment_checks_limit) ... ok
+test_risk_updates_with_criticality (tests.test_functionality.FunctionalityTests.test_risk_updates_with_criticality) ... ok
+test_rollback_on_failed_second_write (tests.test_functionality.FunctionalityTests.test_rollback_on_failed_second_write) ... ok
+test_skip_stage_denied (tests.test_functionality.FunctionalityTests.test_skip_stage_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.055s
+
+OK
